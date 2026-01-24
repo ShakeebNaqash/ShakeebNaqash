@@ -1,12 +1,11 @@
 # Hi, I'm Shakeeb 
 
-Software Engineer passionate about building great products.
+Computer Science Student passionate about building great products.
 
 ## About Me
 
-- Currently working on *****
-- Learning DSA & Web Dev
-- Currently a 3rd Year Comp Sci Student
+- Currently Learning DSA & Web Dev
+- Currently a 3rd Year Computer Science Student
 - Based in Kashmir
 
 ## Tech Stack
