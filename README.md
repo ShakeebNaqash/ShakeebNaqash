@@ -4,9 +4,9 @@ Software Engineer passionate about building great products.
 
 ## About Me
 
-- 🔭 Currently working on 
+- 🔭 Currently working on *****
 - 🌱 Learning DSA & Web Dev
-- 💼 Currently a Comp Sci Student
+- 💼 Currently a 3rd Year Comp Sci Student
 - 📍 Based in Kashmir
 
 ## Tech Stack
