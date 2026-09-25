@@ -5,7 +5,7 @@ Computer Science Student passionate about building great products.
 ## About Me
 
 - Currently Learning DSA & Web Dev
-- Currently a 3rd Year Computer Science Student
+- Currently a 4th Year Computer Science Student
 - Based in Kashmir
 
 ## Tech Stack
