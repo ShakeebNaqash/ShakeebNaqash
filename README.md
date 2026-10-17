@@ -10,13 +10,13 @@ Computer Science Student passionate about building great products.
 
 ## Tech Stack
 
-**Languages:** JavaScript, Python, C/C++
+**Languages:** JavaScript, Python, C/C++, Java
 
-**Frontend:** React, HTML/CSS
+**Frontend:** React, NextJS
 
-**Backend:** Node.js, Express
+**Backend:** NodeJS, Express,FastAPI
 
-**Database:** MySQL, MongoDB
+**Database:** SQL, MongoDB
 
 **Tools:** Git, VS Code, Github
 
