@@ -1,10 +1,10 @@
 # Hi, I'm Shakeeb 
 
-Computer Science Student passionate about building great products.
+A Computer Science Student passionate about building great products.
 
 ## About Me
 
-- Currently Learning DSA & Web Dev
+- Currently Learning DSA & Development
 - Currently a 4th Year Computer Science Student
 - Based in Kashmir
 
