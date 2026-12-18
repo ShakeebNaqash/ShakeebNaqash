@@ -6,11 +6,12 @@
 # `SHAKEEB ARSALAN NAQASH`
 
 ```text
-  ____  _   _    _    _  __
- / ___|| | | |  / \  | |/ /
- \___ \| |_| | / _ \ | ' /
-  ___) |  _  |/ ___ \| . \
- |____/|_| |_/_/   \_\_|\_\
+  ███████╗██╗  ██╗ █████╗ ██╗  ██╗
+ ██╔════╝██║  ██║██╔══██╗██║ ██╔╝
+ ███████╗███████║███████║█████╔╝
+ ╚════██║██╔══██║██╔══██║██╔═██╗
+ ███████║██║  ██║██║  ██║██║  ██╗
+ ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
 
   SOFTWARE ENGINEERING  •  AI/ML  •  OPEN SOURCE
 ```
@@ -104,6 +105,7 @@ Let's build something interesting.
 
 [![GitHub](https://img.shields.io/badge/GitHub-ShakeebNaqash-181717?style=for-the-badge&logo=github)](https://github.com/ShakeebNaqash)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shakeebnaqash-b344ab281)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://shakeebnaqash.netlify.app)
 
 ```bash
 ┌──(shakeeb㉿github)-[~]
