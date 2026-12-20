@@ -115,3 +115,9 @@ Let's build something interesting.
 <p align="center">
   <i>"Building, breaking, learning, and building again."</i>
 </p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ShakeebNaqash&label=Profile%20Views&color=00C7B7&style=for-the-badge" alt="Profile Views" />
+</p>
